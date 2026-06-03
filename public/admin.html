@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CBT Engine - Admin Control Panel</title>
+    <link rel="stylesheet" href="/css/admin.css">
+</head>
+<body>
+
+    <div class="sidebar">
+    <div>
+        <h2>CBT Engine</h2>
+        <div id="sidebarProfileBlock">
+            <p style="text-align: center; color: #bdc3c7; font-style: italic; margin-top:15px;">Awaiting configuration...</p>
+        </div>
+    </div>
+
+    <div style="background: #34495e; padding: 15px; border-radius: 6px; margin-top: auto; margin-bottom: 15px;">
+        <h4 style="margin: 0 0 10px 0; font-size: 14px; color: #ecf0f1; text-align: center;">🔐 Change Password</h4>
+        <input type="password" id="currPassword" placeholder="Current Password" style="padding: 8px; font-size: 12px; margin: 5px 0; background: #2c3e50; color: white; border: 1px solid #455a64;">
+        <input type="password" id="newPassword" placeholder="New Password" style="padding: 8px; font-size: 12px; margin: 5px 0; background: #2c3e50; color: white; border: 1px solid #455a64;">
+        <button onclick="changePassword()" style="background: #e67e22; padding: 8px; font-size: 13px; margin-top: 5px;">Update Password</button>
+    </div>
+    
+    <button class="logout-btn" onclick="triggerAdminLogout()">🚪 Sign Out</button>
+</div>
+
+    <div class="main-content">
+        
+        <div id="profileSummaryContainer" class="institution-banner hidden">
+            <button class="edit-btn" onclick="showEditForm()">✏️ Edit Profile</button>
+            <h2 id="viewInstName">School Name</h2>
+            <p><strong>Registration Number:</strong> <span id="viewRegNo">N/A</span></p>
+            <p><strong>Campus Address:</strong> <span id="viewAddress">N/A</span></p>
+        </div>
+
+        <div id="profileFormContainer" class="section">
+            <h3>🏫 Institutional Profile Configuration</h3>
+            <p style="color: #666; font-size: 13px;">Please establish your school details to unlock operational parameters.</p>
+            
+            <input type="text" id="formInstName" placeholder="Institute / School Name">
+            <input type="text" id="formRegNo" placeholder="Registration Number">
+            <textarea id="formAddress" placeholder="Full Campus Address" rows="3"></textarea>
+            
+            <button onclick="saveProfile()">Save Settings & Lock Profile</button>
+        </div>
+
+        <div class="section">
+            <h3>📚 Dynamic Batch Setup</h3>
+            <input type="text" id="batchName" placeholder="e.g., Mathematics-Grade10">
+            <input type="number" id="strength" placeholder="Student Capacity">
+            <button onclick="createBatch()">Generate Batch Workspace</button>
+        </div>
+
+        <div class="section">
+            <h3>📝 Question Paper Intake (.txt)</h3>
+            <form id="uploadForm">
+                <input type="file" id="quizFile" accept=".txt" required>
+                <button style="background-color: #2ecc71;" type="submit">Upload & Compile into Exam JSON</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="/js/admin.js"></script>
+</body>
+</html>

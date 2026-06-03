@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CBT Engine - Examination Hall</title>
+    <link rel="stylesheet" href="/css/student.css">
+</head>
+<body>
+
+    <div class="exam-header">
+        <div class="logo-zone">
+            <h2>CBT Terminal Panel</h2>
+        </div>
+        <div class="student-meta-zone">
+            <p><strong>Date:</strong> <span id="currentDate">--/--/----</span></p>
+            <p><strong>Time:</strong> <span id="liveClock" style="color: #e74c3c; font-family: monospace; font-size: 15px;">00:00:00 AM</span></p>
+            <p><strong>Candidate ID:</strong> <span id="displayRollId">...</span></p>
+            <p><strong>Assigned Batch:</strong> <span id="displayBatch">...</span></p>
+        </div>
+    </div>
+
+    <div class="exam-container">
+        
+        <div id="quizLoaderState" class="workspace-card text-center">
+            <p style="color: #718096; font-style: italic;">Assembling examination parameters...</p>
+        </div>
+
+        <div id="examWorkspace" class="split-view hidden">
+            
+            <div class="left-content-panel">
+                <div class="workspace-card">
+                    <div id="questionViewer">
+                        </div>
+                    <div class="nav-row">
+                        <button id="prevBtn" onclick="navigateQuestion(-1)">← Previous</button>
+                        <button id="nextBtn" onclick="navigateQuestion(1)">Save & Next →</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="right-palette-panel">
+                <div class="palette-card">
+                    <h3>Question Palette</h3>
+                    <div id="paletteGrid" class="palette-grid">
+                        </div>
+                    <hr style="border: 0; border-top: 1px solid #e2e8f0; margin: 20px 0;">
+                    <button class="final-submit-btn" onclick="triggerExamSubmission()">Submit Examination</button>
+                </div>
+            </div>
+
+        </div>
+
+        <div id="thankYouCanvas" class="workspace-card text-center hidden">
+            <h1 style="color: #2ecc71; font-size: 48px; margin-bottom: 10px;">✔</h1>
+            <h2>Thank You!</h2>
+            <p style="font-size: 16px; color: #4a5568;">Your responses have been successfully compiled and recorded by the server.</p>
+            <p style="font-size: 14px; color: #718096; margin-top: 5px;">You may now close this browser window or step away from your terminal desk.</p>
+        </div>
+
+    </div>
+
+    <script src="/js/student.js"></script>
+</body>
+</html>

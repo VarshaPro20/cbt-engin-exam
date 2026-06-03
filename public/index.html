@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CBT Engine - Gateway Portal</title>
+    <link rel="stylesheet" href="/css/index.css">
+</head>
+<body>
+
+    <div class="login-card">
+        <h2>CBT Engine</h2>
+        
+        <!-- Toggle Tabs for Admin / Student -->
+        <div class="tab-group">
+            <div id="studentTab" class="tab active" onclick="switchTab('student')">Student</div>
+            <div id="adminTab" class="tab" onclick="switchTab('admin')">Admin</div>
+        </div>
+
+        <!-- Student Form Container -->
+        <div id="studentForm">
+            <input type="text" id="studentId" placeholder="Enter Roll ID">
+            <div class="info-text">Format: school_name-Year-roll_no</div>
+            <input type="text" id="studentBatch" placeholder="Enter Assigned Batch Name">
+            <button onclick="loginStudent()">Enter Exam Hall</button>
+        </div>
+
+        <!-- Admin Form Container -->
+        <div id="adminForm" class="hidden">
+            <input type="text" id="adminUser" placeholder="Admin Username">
+            <input type="password" id="adminPass" placeholder="Admin Password">
+            <button onclick="loginAdmin()">Login to Dashboard</button>
+        </div>
+    </div>
+
+    <script src="/js/index.js"></script>
+</body>
+</html>

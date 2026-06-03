@@ -1,0 +1,92 @@
+[
+    {
+        "question": "Q1: What does RAG stand for in AI systems?",
+        "options": [
+            "A) Retrieval-Augmented Generation",
+            "B) Random Access Generation",
+            "C) Recursive AI Graph",
+            "D) Retrieval Assisted Graph"
+        ]
+    },
+    {
+        "question": "Q2: Which component in a RAG pipeline is responsible for fetching relevant documents?",
+        "options": [
+            "A) Generator",
+            "B) Retriever",
+            "C) Tokenizer",
+            "D) Encoder"
+        ]
+    },
+    {
+        "question": "Q3: What is the main purpose of creating an AI agent?",
+        "options": [
+            "A) To store files permanently",
+            "B) To automate decision-making and task execution",
+            "C) To increase internet speed",
+            "D) To replace databases"
+        ]
+    },
+    {
+        "question": "Q4: Which protocol is commonly used to establish a connection between client and server applications?",
+        "options": [
+            "A) HTTP",
+            "B) JPEG",
+            "C) MP3",
+            "D) PNG"
+        ]
+    },
+    {
+        "question": "Q5: In an agent workflow, what does “calling an agent” mean?",
+        "options": [
+            "A) Restarting the computer",
+            "B) Invoking the agent to perform a task",
+            "C) Deleting the agent",
+            "D) Training the agent from scratch"
+        ]
+    },
+    {
+        "question": "Q6: What is the purpose of piping in software systems?",
+        "options": [
+            "A) To connect water systems",
+            "B) To transfer output from one process as input to another",
+            "C) To compress images",
+            "D) To create databases"
+        ]
+    },
+    {
+        "question": "Q7: Which service is commonly used to deploy RAG-based applications in the cloud?",
+        "options": [
+            "A) Cloud platforms like AWS or Azure",
+            "B) MS Paint",
+            "C) VLC Media Player",
+            "D) Notepad"
+        ]
+    },
+    {
+        "question": "Q8: What is usually required before deploying a RAG application?",
+        "options": [
+            "A) Internet disconnection",
+            "B) Vector database setup and model integration",
+            "C) Deleting all documents",
+            "D) Turning off APIs"
+        ]
+    },
+    {
+        "question": "Q9: Which technology helps establish secure communication between services?",
+        "options": [
+            "A) SSL/TLS",
+            "B) ZIP",
+            "C) CSV",
+            "D) GIF"
+        ]
+    },
+    {
+        "question": "Q10: In a RAG system, why is a vector database important?",
+        "options": [
+            "A) It stores images only",
+            "B) It manages operating systems",
+            "C) It enables semantic search for relevant information",
+            "D) It creates spreadsheets"
+        ]
+    }
+]
